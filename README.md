@@ -1,0 +1,1 @@
+This code is meant to replicate the Tiny Reasoning Model as described in the paper "Less is More: Recursive Reasoning with Tiny Networks" by Alexia Jolicoeur-Martineau, 2025, which in turn is based on the Hierarchical Reasoning Model [https://github.com/sapientinc/HRM](code).
